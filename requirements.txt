@@ -1,0 +1,2 @@
+# grok-chat-cli has no third-party dependencies.
+# It runs on the Python 3.9+ standard library alone (urllib, json, argparse).
